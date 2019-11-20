@@ -1,4 +1,4 @@
-Welcome to the PythonExamples wiki!
+
 
 ### Knowledge Base You should know
 
